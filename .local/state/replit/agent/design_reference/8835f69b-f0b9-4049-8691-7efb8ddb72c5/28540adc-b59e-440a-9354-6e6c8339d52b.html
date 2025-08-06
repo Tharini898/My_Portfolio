@@ -1,0 +1,573 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bavatharini Gokulanandan - Python Developer Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'sans': ['Inter', 'sans-serif'],
+                        'mono': ['JetBrains Mono', 'monospace']
+                    },
+                    colors: {
+                        'code-bg': '#0f172a',
+                        'accent-green': '#10b981'
+                    }
+                }
+            }
+        };
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/pyodide/v0.24.1/full/pyodide.js"></script>
+</head>
+<body class="bg-slate-50 text-slate-700">
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 bg-white/90 backdrop-blur-sm border-b border-slate-200 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="font-semibold text-slate-800">Bavatharini G.</div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-slate-600 hover:text-blue-600 transition-colors">Home</a>
+                    <a href="#about" class="text-slate-600 hover:text-blue-600 transition-colors">About</a>
+                    <a href="#projects" class="text-slate-600 hover:text-blue-600 transition-colors">Projects</a>
+                    <a href="#experience" class="text-slate-600 hover:text-blue-600 transition-colors">Experience</a>
+                    <a href="#contact" class="text-slate-600 hover:text-blue-600 transition-colors">Contact</a>
+                </div>
+                <button class="md:hidden text-slate-600">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-20 pb-16 bg-gradient-to-br from-blue-50 to-indigo-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold text-slate-800 mb-6">
+                        Hi, I'm <span class="text-blue-600">Bavatharini</span>
+                    </h1>
+                    <p class="text-xl text-slate-600 mb-8 leading-relaxed">
+                        A passionate Python developer currently on a journey through the 
+                        <span class="font-semibold text-blue-600">100 Days of Python Challenge</span>. 
+                        Building interactive projects and sharing the learning experience.
+                    </p>
+                    <div class="flex flex-wrap gap-4 mb-8">
+                        <a href="#projects" class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition-colors font-medium">
+                            View Projects
+                        </a>
+                        <a href="https://www.linkedin.com/in/bavatharini-gokulanandan-81b761191/" target="_blank" class="border border-slate-300 text-slate-700 px-6 py-3 rounded-lg hover:bg-slate-100 transition-colors font-medium">
+                            <i class="fab fa-linkedin mr-2"></i>LinkedIn
+                        </a>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+                        <div class="flex items-center justify-between mb-3">
+                            <h3 class="font-semibold text-slate-800">100 Days of Python Progress</h3>
+                            <span class="text-sm text-slate-500" data-bind="progressPercentage">23%</span>
+                        </div>
+                        <div class="w-full bg-slate-200 rounded-full h-3">
+                            <div class="bg-gradient-to-r from-blue-500 to-accent-green h-3 rounded-full transition-all duration-300" style="width: 23%" data-bind="progressWidth"></div>
+                        </div>
+                        <p class="text-sm text-slate-600 mt-2">Day <span data-bind="currentDay">23</span> of 100 completed</p>
+                    </div>
+                </div>
+                <div class="lg:text-right">
+                    <!-- Software developer workspace with multiple monitors showing code -->
+                    <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" alt="Software developer workspace" class="rounded-2xl shadow-2xl w-full h-auto max-w-lg mx-auto lg:mx-0" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl sm:text-4xl font-bold text-slate-800 mb-4">About Me</h2>
+                <p class="text-xl text-slate-600 max-w-3xl mx-auto">
+                    A dedicated developer passionate about Python programming and continuous learning
+                </p>
+            </div>
+            <div class="grid lg:grid-cols-3 gap-8">
+                <div class="lg:col-span-2">
+                    <div class="prose prose-lg max-w-none">
+                        <p class="text-slate-600 mb-6">
+                            I'm currently immersed in the comprehensive 100 Days of Python Challenge by Angela Yu, 
+                            where I'm building practical projects daily to strengthen my programming skills. Each project 
+                            is carefully crafted to demonstrate different aspects of Python development, from basic 
+                            algorithms to complex web applications.
+                        </p>
+                        <p class="text-slate-600 mb-6">
+                            My goal is to make Python programming accessible to everyone by creating interactive 
+                            demonstrations that run directly in the browser. Using technologies like Pyodide, 
+                            I'm bringing Python execution to the web, allowing others to experience and learn 
+                            from my projects without any setup requirements.
+                        </p>
+                    </div>
+                    <div class="grid sm:grid-cols-2 gap-6 mt-8">
+                        <div class="bg-slate-50 p-6 rounded-xl">
+                            <i class="fas fa-code text-blue-600 text-2xl mb-4"></i>
+                            <h3 class="font-semibold text-slate-800 mb-2">Python Development</h3>
+                            <p class="text-slate-600 text-sm">Building robust applications with clean, efficient Python code</p>
+                        </div>
+                        <div class="bg-slate-50 p-6 rounded-xl">
+                            <i class="fas fa-globe text-blue-600 text-2xl mb-4"></i>
+                            <h3 class="font-semibold text-slate-800 mb-2">Web Integration</h3>
+                            <p class="text-slate-600 text-sm">Creating interactive web experiences with Python using Pyodide</p>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <!-- Coding projects showcase with Python code on screen -->
+                    <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=600&h=800" alt="Coding projects showcase" class="rounded-xl shadow-lg w-full h-auto" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl sm:text-4xl font-bold text-slate-800 mb-4">100 Days of Python Projects</h2>
+                <p class="text-xl text-slate-600 max-w-3xl mx-auto mb-8">
+                    Interactive Python projects that you can try right in your browser
+                </p>
+                <div class="flex flex-wrap justify-center gap-4">
+                    <button class="bg-blue-600 text-white px-4 py-2 rounded-lg text-sm font-medium">All Projects</button>
+                    <button class="bg-white text-slate-600 px-4 py-2 rounded-lg text-sm font-medium border border-slate-300 hover:bg-slate-50">Beginner</button>
+                    <button class="bg-white text-slate-600 px-4 py-2 rounded-lg text-sm font-medium border border-slate-300 hover:bg-slate-50">Intermediate</button>
+                    <button class="bg-white text-slate-600 px-4 py-2 rounded-lg text-sm font-medium border border-slate-300 hover:bg-slate-50">Advanced</button>
+                </div>
+            </div>
+
+            <!-- @MAP: projects.map(project => ( -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project Card 1 - Completed -->
+                <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden hover:shadow-lg transition-shadow group">
+                    <div class="relative">
+                        <!-- Interactive web application showing a simple game interface -->
+                        <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=400&h=250" alt="Interactive web application" class="w-full h-48 object-cover" />
+                        <div class="absolute top-3 right-3 bg-accent-green text-white px-2 py-1 rounded-full text-xs font-medium">
+                            <i class="fas fa-check mr-1"></i>Completed
+                        </div>
+                        <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                            <button class="bg-white text-slate-800 px-4 py-2 rounded-lg font-medium hover:bg-slate-100 transition-colors" data-event="click:openPreview">
+                                <i class="fas fa-play mr-2"></i>Live Preview
+                            </button>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="text-sm font-medium text-blue-600">Day 1-5</span>
+                            <span class="text-xs text-slate-500">Beginner</span>
+                        </div>
+                        <h3 class="font-semibold text-slate-800 mb-2">Number Guessing Game</h3>
+                        <p class="text-slate-600 text-sm mb-4">An interactive number guessing game with hints and score tracking. Players try to guess a random number with feedback.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-slate-100 text-slate-600 px-2 py-1 rounded text-xs">Random</span>
+                            <span class="bg-slate-100 text-slate-600 px-2 py-1 rounded text-xs">Input/Output</span>
+                            <span class="bg-slate-100 text-slate-600 px-2 py-1 rounded text-xs">Loops</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <button class="text-blue-600 hover:text-blue-700 text-sm font-medium" data-event="click:viewCode">
+                                <i class="fas fa-code mr-1"></i>View Code
+                            </button>
+                            <button class="text-slate-600 hover:text-slate-700 text-sm" data-event="click:shareProject">
+                                <i class="fas fa-share mr-1"></i>Share
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project Card 2 - In Progress -->
+                <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden hover:shadow-lg transition-shadow group">
+                    <div class="relative">
+                        <!-- Software development environment showing Python code -->
+                        <img src="https://images.unsplash.com/photo-1555066931-bf19f8fd1085?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=400&h=250" alt="Python code development" class="w-full h-48 object-cover" />
+                        <div class="absolute top-3 right-3 bg-yellow-500 text-white px-2 py-1 rounded-full text-xs font-medium">
+                            <i class="fas fa-clock mr-1"></i>In Progress
+                        </div>
+                        <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                            <button class="bg-white/80 text-slate-800 px-4 py-2 rounded-lg font-medium cursor-not-allowed" disabled>
+                                <i class="fas fa-hammer mr-2"></i>Coming Soon
+                            </button>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="text-sm font-medium text-blue-600">Day 20-25</span>
+                            <span class="text-xs text-slate-500">Intermediate</span>
+                        </div>
+                        <h3 class="font-semibold text-slate-800 mb-2">Snake Game with Pygame</h3>
+                        <p class="text-slate-600 text-sm mb-4">Classic Snake game implementation using Pygame with collision detection, scoring system, and smooth animations.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-slate-100 text-slate-600 px-2 py-1 rounded text-xs">Pygame</span>
+                            <span class="bg-slate-100 text-slate-600 px-2 py-1 rounded text-xs">OOP</span>
+                            <span class="bg-slate-100 text-slate-600 px-2 py-1 rounded text-xs">Game Logic</span>
+                        </div>
+                        <div class="w-full bg-slate-200 rounded-full h-2 mb-4">
+                            <div class="bg-yellow-500 h-2 rounded-full" style="width: 60%"></div>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-slate-500 text-sm">60% Complete</span>
+                            <span class="text-slate-500 text-sm">ETA: 2 days</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project Card 3 - Planned -->
+                <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden hover:shadow-lg transition-shadow group opacity-75">
+                    <div class="relative">
+                        <!-- Data visualization and analytics dashboard -->
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=400&h=250" alt="Data visualization dashboard" class="w-full h-48 object-cover" />
+                        <div class="absolute top-3 right-3 bg-slate-400 text-white px-2 py-1 rounded-full text-xs font-medium">
+                            <i class="fas fa-calendar mr-1"></i>Planned
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="text-sm font-medium text-blue-600">Day 45-50</span>
+                            <span class="text-xs text-slate-500">Advanced</span>
+                        </div>
+                        <h3 class="font-semibold text-slate-800 mb-2">Stock Price Analyzer</h3>
+                        <p class="text-slate-600 text-sm mb-4">Web scraping and data analysis tool for stock prices with visualization using matplotlib and pandas.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-slate-100 text-slate-600 px-2 py-1 rounded text-xs">Web Scraping</span>
+                            <span class="bg-slate-100 text-slate-600 px-2 py-1 rounded text-xs">Pandas</span>
+                            <span class="bg-slate-100 text-slate-600 px-2 py-1 rounded text-xs">Matplotlib</span>
+                        </div>
+                        <div class="text-center">
+                            <span class="text-slate-500 text-sm">Scheduled for Week 8</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Additional project cards would be mapped here -->
+                <!-- @END_MAP )) -->
+            </div>
+
+            <div class="text-center mt-12">
+                <button class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition-colors font-medium">
+                    Load More Projects
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Code Preview Modal -->
+    <div id="codeModal" class="fixed inset-0 bg-black/50 z-50 hidden items-center justify-center p-4">
+        <div class="bg-white rounded-xl shadow-2xl max-w-4xl w-full max-h-[90vh] overflow-hidden">
+            <div class="flex items-center justify-between p-6 border-b border-slate-200">
+                <h3 class="text-xl font-semibold text-slate-800">Number Guessing Game - Python Code</h3>
+                <button class="text-slate-500 hover:text-slate-700" data-event="click:closeModal">
+                    <i class="fas fa-times text-xl"></i>
+                </button>
+            </div>
+            <div class="p-6 overflow-y-auto">
+                <div class="bg-code-bg rounded-lg p-6 overflow-x-auto">
+                    <pre class="text-green-400 font-mono text-sm"><code># Number Guessing Game
+import random
+
+def number_guessing_game():
+    """Interactive number guessing game with hints and scoring"""
+    
+    print("🎯 Welcome to the Number Guessing Game!")
+    print("I'm thinking of a number between 1 and 100...")
+    
+    # Generate random number
+    secret_number = random.randint(1, 100)
+    attempts = 0
+    max_attempts = 7
+    
+    while attempts < max_attempts:
+        try:
+            # Get user input
+            guess = int(input(f"\nAttempt {attempts + 1}/{max_attempts}: Enter your guess: "))
+            attempts += 1
+            
+            # Check guess
+            if guess == secret_number:
+                print(f"🎉 Congratulations! You guessed it in {attempts} attempts!")
+                score = max(100 - (attempts - 1) * 10, 10)
+                print(f"Your score: {score}/100")
+                break
+            elif guess < secret_number:
+                print("📈 Too low! Try a higher number.")
+            else:
+                print("📉 Too high! Try a lower number.")
+                
+            # Provide hints
+            if attempts == max_attempts // 2:
+                if secret_number % 2 == 0:
+                    print("💡 Hint: The number is even!")
+                else:
+                    print("💡 Hint: The number is odd!")
+                    
+        except ValueError:
+            print("❌ Please enter a valid number!")
+            
+    else:
+        print(f"\n💔 Game Over! The number was {secret_number}")
+        
+    # Ask to play again
+    play_again = input("\n🔄 Would you like to play again? (y/n): ")
+    if play_again.lower() == 'y':
+        number_guessing_game()
+    else:
+        print("👋 Thanks for playing!")
+
+# Run the game
+if __name__ == "__main__":
+    number_guessing_game()</code></pre>
+                </div>
+                <div class="mt-6 flex justify-between items-center">
+                    <div class="flex space-x-4">
+                        <button class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition-colors text-sm">
+                            <i class="fas fa-play mr-2"></i>Run Code
+                        </button>
+                        <button class="border border-slate-300 text-slate-700 px-4 py-2 rounded-lg hover:bg-slate-50 transition-colors text-sm">
+                            <i class="fas fa-copy mr-2"></i>Copy Code
+                        </button>
+                    </div>
+                    <div class="text-sm text-slate-500">
+                        <i class="fas fa-calendar mr-1"></i>Day 1 Project
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Experience & Education Section -->
+    <section id="experience" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl sm:text-4xl font-bold text-slate-800 mb-4">Experience & Education</h2>
+                <p class="text-xl text-slate-600">My journey in technology and continuous learning</p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-12">
+                <!-- Experience Timeline -->
+                <div>
+                    <h3 class="text-2xl font-semibold text-slate-800 mb-8">Professional Experience</h3>
+                    <div class="space-y-8">
+                        <!-- Timeline Item -->
+                        <div class="relative pl-8 border-l-2 border-blue-200">
+                            <div class="absolute -left-2 top-0 w-4 h-4 bg-blue-600 rounded-full"></div>
+                            <div class="bg-slate-50 p-6 rounded-lg">
+                                <div class="flex items-center justify-between mb-2">
+                                    <h4 class="font-semibold text-slate-800">Python Developer</h4>
+                                    <span class="text-sm text-slate-500">2024 - Present</span>
+                                </div>
+                                <p class="text-blue-600 text-sm mb-3">Freelance Projects</p>
+                                <p class="text-slate-600 text-sm">
+                                    Developing Python applications and web solutions. Currently completing the 
+                                    100 Days of Python Challenge to enhance programming skills and build a 
+                                    comprehensive project portfolio.
+                                </p>
+                            </div>
+                        </div>
+                        <!-- Additional timeline items would go here -->
+                    </div>
+                </div>
+
+                <!-- Education Timeline -->
+                <div>
+                    <h3 class="text-2xl font-semibold text-slate-800 mb-8">Education & Certifications</h3>
+                    <div class="space-y-8">
+                        <!-- Education Item -->
+                        <div class="relative pl-8 border-l-2 border-accent-green/30">
+                            <div class="absolute -left-2 top-0 w-4 h-4 bg-accent-green rounded-full"></div>
+                            <div class="bg-slate-50 p-6 rounded-lg">
+                                <div class="flex items-center justify-between mb-2">
+                                    <h4 class="font-semibold text-slate-800">100 Days of Python Challenge</h4>
+                                    <span class="text-sm text-slate-500">2024</span>
+                                </div>
+                                <p class="text-accent-green text-sm mb-3">Angela Yu - Udemy</p>
+                                <p class="text-slate-600 text-sm mb-3">
+                                    Comprehensive Python programming course covering fundamentals to advanced topics 
+                                    including web development, data science, and automation.
+                                </p>
+                                <div class="w-full bg-slate-200 rounded-full h-2">
+                                    <div class="bg-accent-green h-2 rounded-full" style="width: 23%"></div>
+                                </div>
+                                <p class="text-xs text-slate-500 mt-2">Progress: 23/100 days completed</p>
+                            </div>
+                        </div>
+                        <!-- Additional education items would go here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-slate-50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl sm:text-4xl font-bold text-slate-800 mb-4">Let's Connect</h2>
+            <p class="text-xl text-slate-600 mb-12">
+                Interested in collaborating or discussing Python development? I'd love to hear from you!
+            </p>
+
+            <div class="grid md:grid-cols-3 gap-8 mb-12">
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <i class="fab fa-linkedin text-blue-600 text-3xl mb-4"></i>
+                    <h3 class="font-semibold text-slate-800 mb-2">LinkedIn</h3>
+                    <a href="https://www.linkedin.com/in/bavatharini-gokulanandan-81b761191/" target="_blank" class="text-blue-600 hover:text-blue-700 text-sm">
+                        Connect with me
+                    </a>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <i class="fab fa-github text-slate-800 text-3xl mb-4"></i>
+                    <h3 class="font-semibold text-slate-800 mb-2">GitHub</h3>
+                    <a href="#" class="text-blue-600 hover:text-blue-700 text-sm">
+                        View my repositories
+                    </a>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <i class="fas fa-envelope text-blue-600 text-3xl mb-4"></i>
+                    <h3 class="font-semibold text-slate-800 mb-2">Email</h3>
+                    <a href="mailto:contact@example.com" class="text-blue-600 hover:text-blue-700 text-sm">
+                        Send me a message
+                    </a>
+                </div>
+            </div>
+
+            <div class="bg-white p-8 rounded-xl shadow-sm">
+                <h3 class="text-xl font-semibold text-slate-800 mb-6">Send a Message</h3>
+                <form class="space-y-6">
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-medium text-slate-700 mb-2">Name</label>
+                            <input type="text" class="w-full px-4 py-3 border border-slate-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500" placeholder="Your name">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-slate-700 mb-2">Email</label>
+                            <input type="email" class="w-full px-4 py-3 border border-slate-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500" placeholder="your@email.com">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-slate-700 mb-2">Message</label>
+                        <textarea rows="5" class="w-full px-4 py-3 border border-slate-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500" placeholder="Your message..."></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-blue-600 text-white py-3 rounded-lg hover:bg-blue-700 transition-colors font-medium">
+                        Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-800 text-slate-300 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h3 class="text-xl font-semibold text-white mb-4">Bavatharini Gokulanandan</h3>
+                <p class="mb-6">Python Developer | 100 Days of Python Challenge</p>
+                <div class="flex justify-center space-x-6 mb-6">
+                    <a href="https://www.linkedin.com/in/bavatharini-gokulanandan-81b761191/" target="_blank" class="text-slate-400 hover:text-white transition-colors">
+                        <i class="fab fa-linkedin text-xl"></i>
+                    </a>
+                    <a href="#" class="text-slate-400 hover:text-white transition-colors">
+                        <i class="fab fa-github text-xl"></i>
+                    </a>
+                    <a href="#" class="text-slate-400 hover:text-white transition-colors">
+                        <i class="fab fa-twitter text-xl"></i>
+                    </a>
+                </div>
+                <p class="text-slate-500 text-sm">
+                    © 2024 Bavatharini Gokulanandan. Built with Python passion and continuous learning.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // TODO: Implement business logic, API calls, or state management
+        (function() {
+            'use strict';
+            
+            // Initialize Pyodide for Python execution
+            let pyodide;
+            
+            async function initPyodide() {
+                pyodide = await loadPyodide();
+                console.log('Pyodide loaded successfully');
+            }
+            
+            // Smooth scrolling for navigation links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                });
+            });
+            
+            // Project preview functionality
+            document.addEventListener('click', function(e) {
+                if (e.target.closest('[data-event*="openPreview"]')) {
+                    // TODO: Implement project preview modal/iframe functionality
+                    console.log('Opening project preview...');
+                }
+                
+                if (e.target.closest('[data-event*="viewCode"]')) {
+                    const modal = document.getElementById('codeModal');
+                    modal.classList.remove('hidden');
+                    modal.classList.add('flex');
+                }
+                
+                if (e.target.closest('[data-event*="closeModal"]')) {
+                    const modal = document.getElementById('codeModal');
+                    modal.classList.add('hidden');
+                    modal.classList.remove('flex');
+                }
+            });
+            
+            // Close modal when clicking outside
+            document.getElementById('codeModal').addEventListener('click', function(e) {
+                if (e.target === this) {
+                    this.classList.add('hidden');
+                    this.classList.remove('flex');
+                }
+            });
+            
+            // Progress bar animation
+            function animateProgressBar() {
+                const progressBar = document.querySelector('[data-bind="progressWidth"]');
+                if (progressBar) {
+                    progressBar.style.width = '0%';
+                    setTimeout(() => {
+                        progressBar.style.width = '23%';
+                    }, 500);
+                }
+            }
+            
+            // Initialize when DOM is ready
+            document.addEventListener('DOMContentLoaded', function() {
+                animateProgressBar();
+                initPyodide().catch(console.error);
+            });
+            
+            // Mobile menu toggle (if needed)
+            const mobileMenuButton = document.querySelector('[class*="md:hidden"]');
+            if (mobileMenuButton) {
+                mobileMenuButton.addEventListener('click', function() {
+                    // TODO: Implement mobile menu toggle functionality
+                    console.log('Mobile menu toggle');
+                });
+            }
+        })();
+    </script>
+</body>
+</html>

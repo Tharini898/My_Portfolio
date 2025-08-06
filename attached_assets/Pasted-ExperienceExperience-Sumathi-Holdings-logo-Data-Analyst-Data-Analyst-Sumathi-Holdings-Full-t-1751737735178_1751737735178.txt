@@ -1,0 +1,56 @@
+ExperienceExperience
+
+Sumathi Holdings logo
+Data Analyst
+Data Analyst
+Sumathi Holdings · Full-timeSumathi Holdings · Full-time
+Aug 2024 - Present · 1 yrAug 2024 to Present · 1 yr
+On-siteOn-site
+Extract, gather and transform data from various sources including financial systems, databases and spreadsheets. 
+Develop and execute data analysis scripts or queries to identify trends, anomalies and irregularities.
+Create data visualizations and presentations to effectively communicate audit findings and insights to management and Board of Directors.
+Develop and implement continuous monitoring dashboards / solutions.Extract, gather and transform data from various sources including financial systems, databases and spreadsheets. Develop and execute data analysis scripts or queries to identify trends, anomalies and irregularities. Create data visualizations and presentations to effectively communicate audit findings and insights to management and Board of Directors. Develop and implement continuous monitoring dashboards / solutions.
+Microsoft Power BI, Python (Programming Language) and +3 skills
+Research Intelligence Unit logo
+Data Analyst
+Data Analyst
+Research Intelligence Unit · Full-timeResearch Intelligence Unit · Full-time
+Jun 2023 - Jul 2024 · 1 yr 2 mosJun 2023 to Jul 2024 · 1 yr 2 mos
+On-siteOn-site
+Extract, gather and transform data from various sources including financial systems, databases and spreadsheets. 
+Conducted economic data analysis using SQL, Excel, and Python to develop machine learning models for forecasting.
+Collaborated with economists to deploy models for real-time decision-making and communicated insights through reports.
+Designed and implemented Power BI dashboards to visualize economic trends and key features.Extract, gather and transform data from various sources including financial systems, databases and spreadsheets. Conducted economic data analysis using SQL, Excel, and Python to develop machine learning models for forecasting. Collaborated with economists to deploy models for real-time decision-making and communicated insights through reports. Designed and implemented Power BI dashboards to visualize economic trends and key features.
+Microsoft Power BI, Python (Programming Language) and +4 skills
+AIA Sri Lanka logo
+Actuarial Intern
+Actuarial Intern
+AIA Sri Lanka · InternshipAIA Sri Lanka · Internship
+Oct 2022 - Jan 2023 · 4 mosOct 2022 to Jan 2023 · 4 mos
+On-siteOn-site
+• Completed projects on mode mix, SI mix summaries, and time series analysis, enhancing data science and actuarial science knowledge.
+• Developed teamwork and collaboration skills by working closely with team members on project tasks and objectives.• Completed projects on mode mix, SI mix summaries, and time series analysis, enhancing data science and actuarial science knowledge. • Developed teamwork and collaboration skills by working closely with team members on project tasks and objectives.
+Actuarial Science
+EducationEducation
+Coventry University logo
+Coventry University
+Coventry University
+MSc in Data ScienceMSc in Data Science
+Grade: ReadingGrade: Reading
+Key Modules Include:
+• Programming for Data Science – Python, SQL, Spark, and Scala for data workflows
+• Principles of Data Science – Theoretical foundations and statistical methodologies
+• Data Visualization and Communication – Storytelling through data to drive decisions
+• Data Mining – Extracting trends and actionable insights from large datasets
+• Machine Learning – Advanced ML techniques, cloud-based deployment, and workflow management
+• Big Data Analytics – Working with big data platforms and advanced algorithms
+• Artificial Intelligence (AI) – Deep learning, LLMs, and neural network applications
+• Information Retrieval – Structured and unstructured data processing with LLMs
+• Capstone Project – Industry-based data science project with publication potentialKey Modules Include: • Programming for Data Science – Python, SQL, Spark, and Scala for data workflows • Principles of Data Science – Theoretical foundations and statistical methodologies • Data Visualization and Communication – Storytelling through data to drive decisions • Data Mining – Extracting trends and actionable insights from large datasets • Machine Learning – Advanced ML techniques, cloud-based deployment, and workflow management • Big Data Analytics – Working with big data platforms and advanced algorithms • Artificial Intelligence (AI) – Deep learning, LLMs, and neural network applications • Information Retrieval – Structured and unstructured data processing with LLMs • Capstone Project – Industry-based data science project with publication potential
+Python (Programming Language) and Data Analysis
+University of Colombo logo
+University of Colombo
+University of Colombo
+BSc honours in Mathematical Finance , || Industrial Statistics and Mathematical Finance ||BSc honours in Mathematical Finance , || Industrial Statistics and Mathematical Finance ||
+Feb 2019 - May 2023Feb 2019 - May 2023
+Completed core subjects in Statistics, Computer Science, Financial Mathematics, and Pure Mathematics building a strong analytical and quantitative foundation.
